@@ -1,0 +1,300 @@
+\documentclass{article}
+
+% NeurIPS 2023 style
+\usepackage[final]{neurips_2023}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{subcaption}
+
+\title{Multi-Turn GRPO for MCP Server Code Generation}
+
+\author{% 
+  Suchir Agarwal \\
+  Stanford University \\
+  \texttt{suchir@stanford.edu}
+  \And
+  Rami Mrad \\
+  Stanford University \\
+  \texttt{ramimrad@stanford.edu}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Pretrained large language models (LLMs) can write impressive code in one shot, but they struggle to reliably implement structured tool APIs without task-specific adaptation. This is especially true for smaller models.
+We study this problem through a small-scale reinforcement learning (RL) setup that fine-tunes a code model to synthesize simple MCP servers for file-system inspection and portfolio tracking.
+Following the MetaSpatial \citep{anonymous2025metaspatial} framework for spatial reasoning, we cast multi-turn code refinement as a finite-horizon Markov decision process and apply a GRPO-style group relative policy optimization objective on trajectories of code edits.
+Our reward combines deterministic compilation feedback with a learned code-quality judge, and we train the policy using multi-turn rollouts and group-normalized advantages.
+On our two MCP tasks we observe modest but consistent gains in average discounted reward, compile success rate, and judge score over a reference model, suggesting that even lightweight RL can improve reliability on structured code-generation tasks.
+\end{abstract}
+
+\section{Introduction}
+
+Large language models have rapidly become strong general-purpose code generators, enabling natural-language interfaces to programming tasks, interactive development, and tool use \citep{chen2021codex,li2022competition}.
+However, smaller off-the-shelf models still struggle with domain-specific protocols that require strict schemas and long-horizon reasoning.
+One emerging example is the Model Context Protocol (MCP) \citep{anthropic2024introduction}, which specifies how agents expose tools such as search, retrieval, and file-system access via JSON-serializable requests and responses.
+When asked to implement MCP-compatible servers, pretrained models often produce code that partially follows the protocol but fails to compile, mishandles edge cases, or deviates from the intended interface.
+
+In this project, we explore whether reinforcement learning can improve an LLM's ability to implement small MCP servers.
+We focus on two smaller tasks: a read-only file-system server and a portfolio-tracking server.
+Our goal is to study \emph{multi-turn} code generation: given a sequence of previous attempts and feedback, can an LLM refine its implementation to steadily increase code quality?
+
+Our work is inspired by MetaSpatial \citep{anonymous2025metaspatial}, which treats 3D scene layout generation as a reinforcement learning problem with multi-turn refinement and trajectory-level rewards.
+We adapt this idea to the MCP setting by:
+(1) formulating multi-turn code refinement as a finite-horizon Markov decision process; (2) defining a composite reward that combines a compile-success signal and an LLM judge; and (3) applying a GRPO-style \citep{shao2024deepseekmath} group relative policy optimization objective on trajectories of code attempts.
+We fine-tune a Qwen2.5-Coder-3B policy model \citep{hui2024qwen2} and compare its behavior to the reference model (initial weights) on our MCP tasks.
+
+Empirically, we observe weak but consistent improvements: the fine-tuned policy attains higher average discounted reward, slightly higher compile success rates, and better LLM-judge scores than the reference model.
+Although our setting is deliberately small-scale, it illustrates how ideas from RL for spatial reasoning and RLHF \citep{ouyang2022training} can be ported to structured code-generation tasks.
+
+\section{Related Work}
+
+\paragraph{Reinforcement learning for language models.}
+RL has been widely used to align LLMs with human preferences, most prominently through RLHF pipelines that fine-tune instruction-following behavior from ranked or scored responses \citep{ouyang2022training}.
+Policy-gradient methods such as PPO \citep{schulman2017proximal} are now standard in this setting.
+More recently, GRPO-style methods have been proposed for math reasoning \citep{shao2024deepseekmath}, using group-normalized advantages over multiple samples per prompt to stabilize training.
+Our work adopts a similar group-relative objective but in the domain of code generation.
+
+\paragraph{Code generation with LLMs.}
+LLMs trained on large code corpora can generate working programs from natural-language descriptions \citep{chen2021codex,li2022competition}.
+Most prior work optimizes for static benchmarks (e.g., pass@k on small problems) and treats execution feedback only as an evaluation signal.
+By contrast, we embed compilation (and could extend to unit test) outcomes directly into the reward function so they influence learning.
+Our tasks are far simpler than production programming competitions, but they emphasize reliability and interface adherence in a multi-turn setting.
+
+\paragraph{MetaSpatial and structured RL formalisms.}
+MetaSpatial \citep{anonymous2025metaspatial} proposes a multi-turn RL framework for 3D spatial layout generation.
+Given a room description and objects, a vision--language model iteratively refines a JSON layout of object coordinates, receiving rewards from format checks, physics simulators, and a rendering-based VLM judge.
+The algorithm aggregates rewards over trajectories with discounting and applies a GRPO-style objective focused on coordinate tokens.
+We borrow the high-level idea of multi-turn rollouts and relative trajectory scoring, but our environment and reward design are specific to MCP server code.
+
+\section{Problem Formulation}
+
+We follow the decision-making perspective of \citet{Kochenderfer2022} and model multi-turn code refinement as a finite-horizon Markov decision process.
+Each episode corresponds to solving a single MCP task, such as implementing a file-system server.
+
+\paragraph{States.}
+Let $s_t$ denote the (unobserved) true quality and correctness of the candidate implementation at turn $t$.
+In practice, the agent only observes a history or context $c_t$ that includes the task description, the starter code, past code attempts, and the feedback received so far.
+
+\paragraph{Actions.}
+At each turn $t$, the policy model produces a new code candidate $a_t$.
+The action space consists of Python modules that fill in the methods of a task-specific skeleton (e.g., the methods of a \texttt{FileSystemMCPServer} class).
+The first action is an initial implementation; later actions are refinements conditioned on previous attempts and feedback.
+
+\paragraph{Transition and observations.}
+After submitting $a_t$, the environment executes the code in a sandbox to verify it compiles and runs without exceptions.
+It then produces an observation $o_{t+1}$ that includes: (1) whether the code compiled and ran without exceptions; (2) test outcomes; and (3) a numeric score from an LLM judge.
+The transition from $s_t$ to $s_{t+1}$ is stochastic because the policy is sampled and the judge is also stochastic.
+
+\paragraph{Reward.}
+We define a scalar reward $R_t$ at each turn that encourages implementations which both compile and score well under the judge.
+Let $\mathbb{I}(\text{compiles}) \in \{0,1\}$ be a compile-success indicator and let $\text{JudgeScore}_t \in [0,1]$ be the normalized numeric score from the LLM judge.
+Our composite reward is
+\begin{equation}
+R_t = w_{\text{compile}} \; \mathbb{I}(\text{compiles}) + w_{\text{judge}} \; \text{JudgeScore}_t,
+\end{equation}
+with $w_{\text{compile}} = 0.3$ and $w_{\text{judge}} = 0.7$.
+
+For a trajectory of length $T$, we use a discounted return
+\begin{equation}
+R_{\text{traj}} = \sum_{t=0}^{T-1} \gamma^t R_t, \quad \gamma = 0.9,
+\end{equation}
+which emphasizes earlier improvements over later refinements.
+
+\section{Methodology}
+
+We describe the task design, trajectory generation process, reward implementation, and GRPO training objective.
+
+\subsection{MCP tasks and environment}
+
+We define two small MCP-style tasks in \texttt{tasks.py}.
+Each task specifies a human-readable prompt, a Python "starter" module with unimplemented methods, and a test harness that exercises the candidate implementation.
+
+\textbf{File-system MCP server.}
+The first task, \texttt{filesystem}, asks the model to implement a read-only MCP server over a virtual file system.
+The starter code defines a \texttt{FileSystemMCPServer} class with a constructor that receives an in-memory mapping from paths to file contents, and two methods: \texttt{list\_files}, which should return a list of paths optionally filtered by extension, and \texttt{read\_file}, which should read a file or raise \texttt{FileNotFoundError}.
+
+\textbf{Portfolio MCP server.}
+The second task, \texttt{portfolio}, defines a simple in-memory asset portfolio with an \texttt{Asset} dataclass and methods for adding, removing, and summarizing holdings.
+
+These tasks are intentionally small but capture key aspects of MCP servers: predictable method signatures, basic state management, and clear error handling.
+
+\subsection{Trajectory generation}
+
+We follow a multi-turn refinement scheme similar to MetaSpatial's training-time trajectories.
+For each task, we generate $G$ trajectories in parallel, each containing $T$ code attempts.
+In our experiments we use $T = 5$ refinement steps per trajectory and $G = 3$ trajectories per task.
+
+The first turn for each trajectory samples an \emph{initial} implementation by prompting the policy with (i) the task description and (ii) the starter code.
+Later turns feed back the previous code attempt and a short, automatically generated feedback string into the prompt.
+This feedback encodes the most recent reward and whether the code compiled, e.g.,
+\begin{quote}
+\small
+\texttt{reward=0.350, compile=no for task filesystem.}
+\end{quote}
+The policy is then asked to "Provide an improved implementation," yielding a new code candidate.
+
+For each attempt we compute the reward described in Section~\ref{sec:reward-design}.
+The discounted return of a trajectory is the scalar summary used in our GRPO objective.
+
+\subsection{Reward implementation}
+\label{sec:reward-design}
+
+The reward function is combines a deterministic compilation signal with a learned LLM judge that scores code quality.
+
+\textbf{Compilation and tests.}
+We first attempt to import and execute the candidate module in a sandbox.
+If this succeeds without raising an exception, we set $\mathbb{I}(\text{compiles}) = 1$; otherwise it is zero.
+
+\textbf{LLM judge.}
+The numeric component of the reward comes from an \texttt{LLMJudge} class defined in \texttt{judge.py}.
+The judge model (a Qwen3-4B instruction-tuned checkpoint \citep{qwen3technicalreport}) receives the task prompt, a brief summary of the test outcome, and the candidate code.
+It is instructed to assign an integer score from 1 (poor) to 10 (excellent) based on four criteria: correctness and coverage, safety and error handling, clarity and readability, and structure and extensibility.
+We normalize this score to $[0, 1]$ by dividing by 10.
+
+\textbf{Composite reward.}
+Given these components, the composite reward is
+\begin{equation}
+R_t = 0.3 \; \mathbb{I}(\text{compiles}) + 0.7 \; \text{JudgeScore}_t.
+\end{equation}
+This choice reflects our belief that code structure and readability matter, but that compiling successfully is a major requirement.
+We use the same reward for both training and evaluation.
+
+\subsection{GRPO training objective}
+
+We fine-tune a Qwen2.5-Coder-3B-Instruct model as our policy.
+A separate copy of the same architecture, kept frozen, serves as a reference model to define a KL regularizer.
+
+For each task and epoch we:
+(1) generate $G$ trajectories under the current policy using the procedure above;
+(2) compute a discounted return $R_{\text{traj}}$ for each trajectory;
+(3) normalize these returns across the group to obtain advantages; and
+(4) update the policy with a GRPO-style loss.
+
+Let $J_i$ denote the discounted return of trajectory $i$ within a group of size $G$.
+We compute a group-normalized advantage
+\begin{equation}
+A_i = \frac{J_i - \mu}{\sigma + \varepsilon},
+\end{equation}
+where $\mu$ and $\sigma$ are the mean and standard deviation of $\{J_1, \dots, J_G\}$, and $\varepsilon$ is a small constant for numerical stability.
+This removes scale and bias from the reward signal and focuses the update on relative improvements within the batch.
+
+To approximate the policy gradient we optimize a GRPO-style objective over groups of trajectories using a finite-sample average:
+{\footnotesize
+\begin{equation}
+\begin{split}
+    \mathcal{L}_{\text{GRPO}}(\theta)
+    &= - \frac{1}{G}\sum_{i=1}^G \left\{ \min \left[ r_i A_i, \; \mathrm{clip} \left( r_i, 1 - \epsilon, 1 + \epsilon \right) A_i \right] - \beta \, \mathcal{D}_{\text{KL}}\!\left[\pi_{\theta} \,\|\, \pi_{\text{ref}}\right] \right\},
+\end{split}
+\label{eq:grpo-loss}
+\end{equation}
+}
+where $r_i = \frac{\pi_\theta(\tau_i)}{\pi_{\text{ref}}(\tau_i)}$ is the likelihood ratio between the policy and reference models for trajectory $i$, $\epsilon$ is a clipping parameter, and $\mathcal{D}_{\text{KL}}[\pi_\theta \,\|\, \pi_{\text{ref}}]$ is a KL-divergence regularizer weighted by $\beta$.
+The first term is analogous to PPO's clipped surrogate objective \citep{schulman2017proximal}, while the second discourages the policy from drifting too far from the reference model.
+
+We train for 50 epochs with a learning rate of $3\times 10^{-6}$ and small batch size, logging both average loss and average discounted reward per epoch.
+
+\section{Experiments}
+
+We now evaluate whether GRPO fine-tuning improves the behavior of the policy on our MCP tasks.
+Our metrics are average discounted reward, compile success rate, and the normalized judge score.
+
+\subsection{Setup}
+
+We compare two models:
+(1) a reference Qwen2.5-Coder-3B-Instruct model \citep{hui2024qwen2} used as both the initial policy and the KL reference during training, and
+(2) a GRPO-fine-tuned version of the same checkpoint after 50 epochs of training.
+Evaluation is performed on the same two MCP tasks used for training.
+
+For each task and model we sample 50 trajectories with $T = 5$ refinement turns and compute the following aggregate statistics:
+(1) mean discounted reward per trajectory, (2) fraction of final attempts that compile successfully, and (3) mean normalized judge score on final attempts.
+To visualize training dynamics we also log reward and loss curves over epochs.
+
+\subsection{Training dynamics}
+
+Figure~\ref{fig:training-curves} shows the training curves for the GRPO-fine-tuned policy. We see that reward trends upwards and loss trends downwards over epochs.
+
+\begin{figure}[t]
+  \centering
+  \begin{subfigure}[t]{0.47\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/reward_curve}
+    \caption{Average discounted reward per epoch.}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[t]{0.47\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/loss_curve}
+    \caption{GRPO loss per epoch.}
+  \end{subfigure}
+  \caption{Training curves for the GRPO-fine-tuned policy over 50 epochs.}
+  \label{fig:training-curves}
+\end{figure}
+
+\subsection{Pre- vs.\ post-fine-tuning performance}
+
+Figure~\ref{fig:comparison-bars} and Table~\ref{tab:results} summarize aggregate metrics before and after GRPO fine-tuning.
+Compared to the reference model, the fine-tuned policy increases compile success from $80\%$ to $83\%$ and improves the average judge score from $0.51$ to $0.63$.
+As a result, the mean discounted reward rises from $0.60$ to $0.65$.
+
+\begin{table}[t]
+  \centering
+  \caption{Evaluation metrics averaged over 50 trajectories per task. Standard deviations are computed across trajectories.}
+  \begin{tabular}{lccc}
+    \toprule
+    Model & Discounted Reward & Compile Success & Judge Score \\
+    \midrule
+    Reference & $0.60 \pm 0.05$ & $80\% \pm 4\%$ & $0.51 \pm 0.08$ \\
+    GRPO-fine-tuned & $0.65 \pm 0.04$ & $83\% \pm 7\%$ & $0.63 \pm 0.07$ \\
+    \bottomrule
+  \end{tabular}
+  \label{tab:results}
+\end{table}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.85\linewidth]{figures/comparison_bars}
+  \caption{Grouped bar chart of the same metrics in Table~\ref{tab:results}, showing pre- vs post-fine-tuning performance across discounted reward, compile success rate, and LLM judge score. Error bars denote the standard deviations reported in Table~\ref{tab:results}.}
+  \label{fig:comparison-bars}
+\end{figure}
+
+Qualitatively, we observe that the fine-tuned model is more likely to respect the method signatures in the starter code and raise the correct exceptions for error cases.
+The reference model occasionally ignores edge cases or returns dictionaries instead of the expected return types, behaviors that the judge penalizes.
+
+\section{Discussion and Conclusion}
+
+Our experiments suggest that even a small-scale RL setup can nudge a code model toward more reliable implementations of MCP-style servers.
+By casting multi-turn code refinement as an MDP and applying a GRPO-style objective with a composite reward, we obtain a policy that modestly outperforms its reference model on discounted reward, compile success, and judged code quality.
+
+However, our study has several limitations.
+First, the task set is extremely small: two toy MCP servers with relatively shallow logic. We also use these same tasks for training and evaluation, so we have no sense of whether this fine-tuning generalizes out-of-sample.
+Second, our judge is itself an LLM that may be biased or inconsistent, and we do no work to align it with human preferences. Furthermore, given that the task set is so small, we could have developed a library of unit tests to use in place of the judge or to instill some human-aligned signal into the reward.
+Third, our reward does not explicitly incorporate richer notions of robustness or security, which are crucial for real-world tools. Finally, our group size is very small (due to compute constraints), so our advantage estimates likely have high variance.
+
+Future work could address these limitations by scaling to a larger suite of MCP tasks, incorporating human feedback alongside the LLM judge, and exploring more structured reward decompositions (e.g., separating interface adherence, error handling, and performance).
+It would also be interesting to combine our GRPO-style updates with supervised fine-tuning on high-reward rollouts, as in MetaSpatial's pseudo-annotation pipeline, to further stabilize training.
+
+
+\section*{Author Contributions}
+
+\textbf{Rami Mrad} set up the LLM judge and policy models, implemented the inference pipeline, and worked on trajectory generation.
+\textbf{Suchir Agarwal} implemented the reward function and the GRPO training loop for fine-tuning the policy.
+
+\clearpage
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

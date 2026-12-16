@@ -26,7 +26,7 @@ How to read these numbers:
 - **Training and evaluation use the same two task prompts.** There is no held-out task. The falling loss shows the model fitting 64 training pairs over 50 epochs, not generalization.
 - **The calibration set is small and easy.** The 8 seed pairs are short written descriptions of implementations with hand-assigned test outcomes. In 6 of the 8, the preferred side is the only one marked as passing.
 
-**GRPO study.** The code is complete and runnable (`grpo/run.py`), but the source repository has no saved training logs, metrics or evaluation outputs from a GRPO run. **GRPO results are not recorded.**
+**GRPO study.** The code is complete and runnable (`grpo/run.py`), but the source repository has no saved training logs, metrics or evaluation outputs from a GRPO run. **GRPO results are not recorded.** The study's write-up is in [`paper/paper.pdf`](paper/paper.pdf) and is included unchanged. Its training curves, bar chart and Table 1 are drawn by `paper/figures/generate_figures.py` from values set in that script. They cannot be traced to a saved run, so they are not quoted here.
 
 All DPO numbers above are recomputed from the files in `results/` by `scripts/summarize_results.py`. `results/README.md` says where each file came from.
 
@@ -67,6 +67,7 @@ grpo/                reinforcement-learning study
   evaluation_utils.py  GRPO training loop and evaluation
   run.py             CLI: train, then evaluate
   debug_generation.py  generation sanity check
+paper/               GRPO write-up (PDF, LaTeX source, figure script), unchanged
 results/             recorded DPO outputs (see results/README.md)
 scripts/summarize_results.py   recomputes every number in this README
 tests/               CPU tests for the shared harness
