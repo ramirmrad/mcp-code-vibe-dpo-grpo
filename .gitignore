@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Run outputs (models, checkpoints, generated data, logs)
+artifacts/
+wandb/
+*.safetensors
+*.bin
+*.log
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+.huggingface/
+.netrc
+
+# Editors / OS
+.vscode/
+.idea/
+.cursor/
+*.swp
+.DS_Store
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.toc
