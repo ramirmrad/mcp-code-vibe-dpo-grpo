@@ -1,0 +1,80 @@
+{
+  "judge_alignment": {
+    "n_seed_pairs": 8,
+    "accuracy": 1.0,
+    "cohens_kappa": 1.0,
+    "confusion_matrix": {
+      "gold_candidate_pred_candidate": 4,
+      "gold_candidate_pred_baseline": 0,
+      "gold_baseline_pred_candidate": 0,
+      "gold_baseline_pred_baseline": 4
+    }
+  },
+  "preference_data": {
+    "n_pairs": 64,
+    "pairs_per_task": {
+      "filesystem": 32,
+      "portfolio": 32
+    },
+    "judge_preferred_llama_over_tinyllama": 59,
+    "unit_tests_passed_baseline": 0,
+    "unit_tests_passed_candidate": 0
+  },
+  "compile_audit": {
+    "baseline": {
+      "compiles": 46,
+      "n": 64
+    },
+    "candidate": {
+      "compiles": 47,
+      "n": 64
+    },
+    "chosen": {
+      "compiles": 44,
+      "n": 64
+    },
+    "rejected": {
+      "compiles": 49,
+      "n": 64
+    }
+  },
+  "training": {
+    "source": "Training-progress table printed by transformers.Trainer in the run notebook",
+    "steps_completed": 400,
+    "total_steps": 400,
+    "wall_clock_h_mm_ss": "2:49:39",
+    "epochs": "50/50",
+    "gpu": "Colab A100 (gpuType in the run notebook metadata)",
+    "logging_steps": 10,
+    "first_logged": {
+      "step": 10,
+      "loss": 0.6728
+    },
+    "last_logged": {
+      "step": 400,
+      "loss": 0.1701
+    },
+    "min_logged": {
+      "step": 230,
+      "loss": 0.1089
+    }
+  },
+  "evaluation": {
+    "n_comparisons": 20,
+    "per_task": {
+      "filesystem": 10,
+      "portfolio": 10
+    },
+    "eval_judge_preferred_policy": 20,
+    "win_rate": 1.0,
+    "policy_tests_passed": 0,
+    "baseline_tests_passed": 0,
+    "policy_failure_messages": {
+      "Test harness error: unexpected indent": 4,
+      "Compile error: unterminated triple-quoted string literal": 4,
+      "Compile error: 'NoneType' object has no attribute '__dict__'": 4,
+      "Compile error: '{' was never closed": 4,
+      "Compile error: unterminated f-string literal": 2
+    }
+  }
+}

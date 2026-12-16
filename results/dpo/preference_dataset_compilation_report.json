@@ -1,0 +1,3588 @@
+[
+  {
+    "index": 0,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated string literal (detected at line 62) (baseline_code_block_0, line 62)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated string literal (detected at line 62) (rejected_block_0, line 62)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 1,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 2,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 3,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 4,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 5,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 6,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 7,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated string literal (detected at line 80) (candidate_code_block_0, line 80)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated string literal (detected at line 80) (chosen_block_0, line 80)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 8,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 9,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 10,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 11,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 12,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 13,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated string literal (detected at line 58) (baseline_code_block_0, line 58)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated string literal (detected at line 58) (rejected_block_0, line 58)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 14,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_1, line 1)"
+          },
+          {
+            "block_index": 2,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_2, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_1, line 1)"
+          },
+          {
+            "block_index": 2,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_2, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 15,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 16,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 17,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 18,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 19,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 20,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 21,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 22,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_1, line 1)"
+          },
+          {
+            "block_index": 2,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated triple-quoted string literal (detected at line 74) (candidate_code_block_0, line 70)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_1, line 1)"
+          },
+          {
+            "block_index": 2,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated triple-quoted string literal (detected at line 74) (rejected_block_0, line 70)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 23,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 24,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 25,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "IndentationError: unexpected indent (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "IndentationError: unexpected indent (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 26,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 27,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 28,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 29,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 30,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 31,
+    "task": "filesystem",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 32,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 33,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 34,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 35,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 36,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 37,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 38,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 2,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_2, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 2,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_2, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 39,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 40,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 41,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 42,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 43,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 44,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 45,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 46,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 47,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 48,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_1, line 1)"
+          },
+          {
+            "block_index": 2,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_2, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_1, line 1)"
+          },
+          {
+            "block_index": 2,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_2, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 49,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 50,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 51,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 52,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 53,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (candidate_code_block_0, line 1)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (chosen_block_0, line 1)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 54,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated string literal (detected at line 72) (candidate_code_block_0, line 72)"
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: unterminated string literal (detected at line 72) (chosen_block_0, line 72)"
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 55,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 56,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 57,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 58,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 59,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          },
+          {
+            "block_index": 1,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 60,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 61,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 62,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (baseline_code_block_0, line 1)"
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": false,
+        "compiles": false,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": false,
+            "error": "SyntaxError: invalid syntax (rejected_block_0, line 1)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": 63,
+    "task": "portfolio",
+    "compile_results": {
+      "baseline_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "candidate_code": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "chosen": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      },
+      "rejected": {
+        "has_code": true,
+        "used_code_blocks": true,
+        "compiles": true,
+        "blocks": [
+          {
+            "block_index": 0,
+            "compiles": true,
+            "error": null
+          }
+        ]
+      }
+    }
+  }
+]

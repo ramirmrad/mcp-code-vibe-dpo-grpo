@@ -1,0 +1,9 @@
+{
+  "source": "Training-progress table printed by transformers.Trainer in the run notebook",
+  "steps_completed": 400,
+  "total_steps": 400,
+  "wall_clock_h_mm_ss": "2:49:39",
+  "epochs": "50/50",
+  "gpu": "Colab A100 (gpuType in the run notebook metadata)",
+  "logging_steps": 10
+}

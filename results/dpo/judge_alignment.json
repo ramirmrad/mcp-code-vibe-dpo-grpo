@@ -1,0 +1,24 @@
+{
+  "accuracy": 1.0,
+  "kappa": 0.9999999800000003,
+  "preds": [
+    "candidate",
+    "baseline",
+    "candidate",
+    "baseline",
+    "candidate",
+    "baseline",
+    "candidate",
+    "baseline"
+  ],
+  "confusion_matrix": {
+    "gold_candidate_pred_candidate": 4,
+    "gold_candidate_pred_baseline": 0,
+    "gold_baseline_pred_candidate": 0,
+    "gold_baseline_pred_baseline": 4
+  },
+  "bias": {
+    "Attempt A": 0.5,
+    "Attempt B": 0.5
+  }
+}
