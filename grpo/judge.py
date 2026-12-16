@@ -515,7 +515,7 @@ class LLMJudge:
         return None
 
 
-tinyllama_judge = LLMJudge(
+train_judge = LLMJudge(
     CONFIG.judge_model,
     use_self_consistency=CONFIG.judge_use_self_consistency,
     votes=CONFIG.judge_self_consistency_votes,
@@ -524,7 +524,7 @@ tinyllama_judge = LLMJudge(
 
 def release_judge() -> None:
     """Free the current judge model/tokenizer from memory."""
-    name = tinyllama_judge.model_name
+    name = train_judge.model_name
     if name in _model_cache:
         del _model_cache[name]
     if name in _tokenizer_cache:
@@ -540,7 +540,7 @@ def compute_alignment(samples: List[Dict[str, str]]) -> Dict[str, Any]:
     preds = []
     for sample in samples:
         task = TASK_LIBRARY[sample["task"]]
-        judge_choice = tinyllama_judge.score(
+        judge_choice = train_judge.score(
             task,
             sample.get("baseline_code", ""),
             sample.get("candidate_code", ""),

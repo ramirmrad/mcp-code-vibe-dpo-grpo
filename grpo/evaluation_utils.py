@@ -49,7 +49,7 @@ def sync_artifacts_to_drive(
     """Copy key GRPO artifacts (models, reports) to Google Drive."""
     drive_base = Path(drive_root or "/content/drive/MyDrive/mcp_grpo_artifacts")
     drive_base.mkdir(parents=True, exist_ok=True)
-    items: List[Path] = artifacts or [ARTIFACT_DIR / "tinyllama-grpo", ARTIFACT_DIR]
+    items: List[Path] = artifacts or [ARTIFACT_DIR / "grpo-policy", ARTIFACT_DIR]
     copied: List[Path] = []
     for item in items:
         item_path = Path(item)

@@ -9,7 +9,7 @@ import numpy as np
 
 from grpo.config import CONFIG
 from mcp_vibe.harness import _execute_candidate, run_task_tests
-from grpo.judge import tinyllama_judge
+from grpo.judge import train_judge
 from grpo.models import build_prompt, generate_completion
 from mcp_vibe.tasks import MCPTask
 
@@ -86,7 +86,7 @@ def compute_reward(task: MCPTask, code: str, tests: Optional[Dict[str, Any]] = N
     tests_result = tests
     if CONFIG.reward_use_unit_tests and tests_result is None:
         tests_result = run_task_tests(task, code)
-    judge_score = tinyllama_judge.score_numeric(task, code, tests=tests_result)
+    judge_score = train_judge.score_numeric(task, code, tests=tests_result)
     return CONFIG.w_compile * compile_ok + CONFIG.w_judge * judge_score
 
 
